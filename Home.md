@@ -6,4 +6,4 @@ Welcome to the Documentation wiki!
 
 ## Requirements
 
-Event Management System
+[Event Management System](https://github.com/mF2C/Documentation/wiki/Event-Management-System) documents the events that are required by the different modules
